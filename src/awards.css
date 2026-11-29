@@ -1,0 +1,25 @@
+.nominees-editor .section-label>span:first-child{display:flex;align-items:center;gap:5px}
+.nominees-editor>.field-help{margin:0 0 9px}
+.nominee-editor-number{color:#a18d55;font-size:9px;font-variant-numeric:tabular-nums;min-width:18px}
+.nominees-editor .icon-btn:disabled{opacity:.3;cursor:not-allowed}
+.screen .kind-awards{padding-top:2.4cqw;padding-bottom:1.9cqw}
+.screen .kind-awards .screen-copy{width:100%}
+.screen .kind-awards h2{max-width:84%;line-height:1.15}
+.screen .kind-awards .screen-eyebrow{margin-bottom:1cqw}
+.screen .kind-awards .screen-subtitle{margin-top:.7cqw;font-size:1.5cqw}
+.screen.secondary-clean .kind-awards .screen-subtitle{font-size:1.15cqw}
+.awards-emblem{position:absolute;right:.6cqw;top:0;width:6cqw;height:6cqw;color:var(--screen-accent);opacity:.85}
+.screen-nominees{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9cqw 1.4cqw;list-style:none;padding:0;margin:1.7cqw 0 0}
+.nominee-card{display:flex;align-items:center;gap:1.15cqw;min-width:0;min-height:5.2cqw;padding:1cqw 1.25cqw;border:.08cqw solid color-mix(in srgb,var(--screen-accent) 36%,transparent);border-radius:.45cqw;background:color-mix(in srgb,var(--screen-accent) 7%,transparent)}
+.nominee-number{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:2.2cqw;height:2.2cqw;border:.08cqw solid color-mix(in srgb,var(--screen-accent) 46%,transparent);border-radius:50%;color:var(--screen-accent);font-family:'DM Sans',sans-serif;font-size:.8cqw;font-variant-numeric:tabular-nums}
+.nominee-card>div{min-width:0}
+.nominee-card strong{display:block;font-family:var(--headline-font);font-size:2.2cqw;font-weight:400;line-height:1.22;color:var(--screen-ink);overflow-wrap:anywhere}
+.font-sketch .nominee-card strong{font-weight:700}
+.nominee-card p{margin:.35cqw 0 0;color:var(--screen-muted);font-family:var(--secondary-font);font-size:1.15cqw;line-height:1.35;white-space:pre-line;overflow-wrap:anywhere}
+.secondary-clean .nominee-card p{font-size:.95cqw}
+.nominee-card:only-child{grid-column:1/-1}
+.screen .kind-awards .screen-rule{margin-top:1.5cqw}
+.screen .kind-awards .screen-note{margin-top:.75cqw}
+.screen.animated .nominee-card{animation:menuAppear .9s ease both;animation-delay:var(--item-delay)}
+@media(max-width:700px){.nominee-editor-number{font-size:11px;min-width:22px}}
+@media(prefers-reduced-motion:reduce){.screen .nominee-card{animation:none!important;opacity:1!important;transform:none!important}}
